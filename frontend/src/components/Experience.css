@@ -77,27 +77,38 @@
 
 .experience-header {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.experience-title-group {
+  display: flex;
   align-items: center;
   gap: 1rem;
-  margin-bottom: 1rem;
+  flex-wrap: wrap;
 }
 
 .experience-position {
   font-size: 1.5rem;
-  font-weight: 600;
+  font-weight: 700;
   color: #ffffff;
   margin: 0;
 }
 
 .experience-company {
   color: #06b6d4;
-  font-weight: 600;
-  font-size: 1.1rem;
+  font-weight: 700;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
 }
 
 .experience-duration {
   color: #a0a0a0;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
   font-size: 0.9rem;
   margin-left: auto;
   background: rgba(6, 182, 212, 0.1);

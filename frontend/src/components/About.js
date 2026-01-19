@@ -11,36 +11,36 @@ const About = ({ data }) => {
         <div className="about-content">
           <div className="about-text">
             <p className="about-paragraph">
-              I am a dedicated Shopify developer with <strong>1.5 years of professional experience</strong> in developing 
-              and optimizing e-commerce solutions. My expertise encompasses the full spectrum of Shopify platform 
-              development, from custom theme creation to advanced API integrations.
+              I'm a passionate <strong>Shopify developer and e-commerce specialist</strong> with <strong>1.5+ years</strong> of 
+              professional experience building high-performance stores for diverse brands. My focus is on creating seamless, 
+              conversion-optimized shopping experiences through custom Liquid templates, advanced API integrations, and strategic store optimization.
             </p>
             <p className="about-paragraph">
-              I specialize in creating custom Shopify themes using Liquid templating, developing seamless 
-              integrations with third-party applications, and optimizing store performance to maximize conversion rates. 
-              My technical proficiency includes working with Shopify APIs, customizing storefronts, and implementing 
-              advanced features that enhance user experience and drive business results.
+              At <strong>Mensa Brands</strong>, I've successfully developed and maintained <strong>23+ Shopify stores</strong>, serving 
+              leading brands including MyFitness, Dennis Lingo, Villain, Botanic Hearth, and many others. I specialize in building 
+              scalable solutions that enhance user experience, maximize conversion rates, and drive measurable business growth.
             </p>
             <p className="about-paragraph">
-              I maintain a commitment to continuous learning and stay current with the latest Shopify features and 
-              industry best practices to deliver innovative solutions that contribute to business growth and success.
+              My expertise spans the complete Shopify ecosystem—from theme development and customization using Liquid templating, 
+              to sophisticated integrations with third-party applications, API development, and performance optimization. I stay 
+              committed to continuous learning and best practices to deliver innovative solutions that create real business impact.
             </p>
           </div>
           <div className="about-highlights">
             <div className="highlight-item">
               <div className="highlight-icon">🎯</div>
-              <h3>Focused Expertise</h3>
-              <p>Dedicated to Shopify platform with deep understanding of its capabilities</p>
+              <h3>Specialized Expertise</h3>
+              <p>Deep mastery of Shopify platform with proven track record of building premium stores</p>
             </div>
             <div className="highlight-item">
               <div className="highlight-icon">⚡</div>
-              <h3>Performance First</h3>
-              <p>Optimizing stores for speed, SEO, and conversion rates</p>
+              <h3>Performance Driven</h3>
+              <p>Optimizing for speed, SEO, conversions, and user experience to maximize ROI</p>
             </div>
             <div className="highlight-item">
               <div className="highlight-icon">🔧</div>
               <h3>Custom Solutions</h3>
-              <p>Building tailored themes and integrations that meet specific business needs</p>
+              <p>Tailored themes and integrations that solve unique business challenges</p>
             </div>
           </div>
         </div>

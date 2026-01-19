@@ -65,14 +65,15 @@ const Header = () => {
     <header className={`header ${isScrolled ? 'scrolled' : ''}`}>
       <div className="header-container">
         <div className="logo" onClick={handleLogoClick}>
-          <span className="logo-text">Portfolio</span>
+          <span className="logo-icon">👨‍💻</span>
+          <span className="logo-text">Bhavna</span>
         </div>
         <nav className={`nav ${isMobileMenuOpen ? 'open' : ''}`}>
           <a href="/#about" onClick={(e) => { e.preventDefault(); scrollToSection('about'); }}>About</a>
           <a href="/#experience" onClick={(e) => { e.preventDefault(); scrollToSection('experience'); }}>Experience</a>
           <a href="/#skills" onClick={(e) => { e.preventDefault(); scrollToSection('skills'); }}>Skills</a>
-          <a href="/#projects" onClick={(e) => { e.preventDefault(); scrollToSection('projects'); }}>Projects</a>
-          <a href="/#contact" onClick={(e) => { e.preventDefault(); scrollToSection('contact'); }}>Contact</a>
+          <a href="/#projects" onClick={(e) => { e.preventDefault(); scrollToSection('projects'); }}>Portfolio</a>
+          <a href="/#contact" onClick={(e) => { e.preventDefault(); scrollToSection('contact'); }} className="nav-contact">Get In Touch</a>
         </nav>
         <button 
           className={`mobile-menu-toggle ${isMobileMenuOpen ? 'open' : ''}`}

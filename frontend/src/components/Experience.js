@@ -6,7 +6,7 @@ const Experience = ({ data }) => {
 
   return (
     <section id="experience" className="experience">
-      <h2 className="section-title">Experience</h2>
+      <h2 className="section-title">Professional Experience</h2>
       <div className="experience-container">
         {data.map((exp, index) => (
           <div key={exp.id || index} className="experience-item">
@@ -16,9 +16,11 @@ const Experience = ({ data }) => {
             </div>
             <div className="experience-content">
               <div className="experience-header">
-                <h3 className="experience-position">{exp.position}</h3>
+                <div className="experience-title-group">
+                  <h3 className="experience-position">{exp.position}</h3>
+                  <span className="experience-duration">📅 {exp.duration}</span>
+                </div>
                 <span className="experience-company">{exp.company}</span>
-                <span className="experience-duration">{exp.duration}</span>
               </div>
               <p className="experience-description">{exp.description}</p>
               <div className="experience-technologies">
